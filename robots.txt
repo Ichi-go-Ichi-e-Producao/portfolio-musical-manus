@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lumen-trap.com/sitemap.xml
